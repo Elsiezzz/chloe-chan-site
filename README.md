@@ -1,4 +1,4 @@
-# Chloe Chan — personal site
+# Susan Chan — personal site
 
 A single-page editorial CV site. No build step, no dependencies, no framework.
 Four files, plain HTML/CSS/JS.
